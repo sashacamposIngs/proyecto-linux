@@ -1,0 +1,11 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f4f6f8; color: #2c3e50; line-height: 1.6; }
+header { background-color: #1f3a5f; color: white; text-align: center; padding: 40px 20px; }
+header h1 { font-size: 2.2em; }
+nav { background-color: #16283f; display: flex; justify-content: center; gap: 25px; padding: 12px; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #6fa8dc; }
+main { max-width: 800px; margin: 30px auto; padding: 0 20px; }
+section { background: white; padding: 20px 25px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+h2 { color: #1f3a5f; margin-bottom: 12px; border-bottom: 2px solid #6fa8dc; padding-bottom: 6px; }
+footer { text-align: center; padding: 20px; background-color: #1f3a5f; color: white; }
